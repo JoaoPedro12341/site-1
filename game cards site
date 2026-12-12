@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Card de Jogo</title>
+    </head>
+    <body>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Card de Jogo</title>
+        <link rel = "stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="card">
+            <img src= "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1nnJCJIHFQWJl4syczMn__Ym1P5eNGUEo_aI8_GhU2vjoCa0grWAm9tbryx8efgdbAGVvWxgtF_qXQfvimrf-OMFz5rY2YCtcE-FcvvnvyNc0DyjHchdHHhWbxN90GC-N6u4XUs0VRR5_/s1600/undertale.jpg" alt="Imagem do Jogo"
+             <div class="card-content">
+                <span class="badge">Novo</span>
+                <h2>Undertale</h2>
+                <p>Undertale é um RPG indie aclamado, lançado em 2015 por Toby Fox, onde o jogador controla uma criança presa no subsolo com monstros.</p>
+                <button>Comprar</button>
+            </div>
+        </div>
+
+    </body>
+</html>           
